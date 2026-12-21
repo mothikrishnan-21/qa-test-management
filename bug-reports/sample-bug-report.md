@@ -1,21 +1,28 @@
 # Sample Bug Report
 
-Defect ID: BUG-001
+- **Defect ID:** BUG-LOGIN-001
+- **Title:** Login form accepts an invalid email format
+- **Module:** Login
+- **Severity:** Medium (proposed)
+- **Priority:** Medium (proposed)
+- **Environment:** Sample / not tied to a live application
+- **Precondition:** Login page is open.
 
-Module: Login
+## Steps to reproduce
 
-Title: Invalid email format validation
+1. Open the login page.
+2. Enter `userexample.com` in the email field.
+3. Enter any password.
+4. Select Login.
 
-Steps to reproduce:
-1. Open login page.
-2. Enter an invalid email.
-3. Enter a password.
-4. Click Login.
+## Expected result
 
-Expected Result:
-The system should display an email validation message.
+The application should show an email-format validation message and should not submit the login request.
 
-Actual Result:
-To be verified through application testing.
+## Actual result
 
-Status: Sample bug report
+To be confirmed by executing the test against an application. This sample report intentionally does not claim a real observed defect.
+
+## Status
+
+Example template — not an actual production defect.
